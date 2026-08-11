@@ -1,46 +1,36 @@
-html
-<!DOCTYPE html>
-<html>
-<head>
-    <title>My Shopping Website</title>
-</head>
+====================================
+        MY SHOPPING WEBSITE
+====================================
 
-<body>
+Welcome to My Online Store!
 
-    <h1> My Shopping Website</h1>
+----------- PRODUCTS --------------
 
-    <hr>
+1. T-Shirt
+   Price: ₹499
 
-    <h2>Products</h2>
+2. Jeans
+   Price: ₹999
 
-    <div>
-        <h3>T-Shirt</h3>
-        <p>Price: ₹500</p>
-        <button>Add to Cart</button>
-    </div>
+3. Shoes
+   Price: ₹1499
 
-    <hr>
+4. Watch
+   Price: ₹799
 
-    <div>
-        <h3>Shoes</h3>
-        <p>Price: ₹1200</p>
-        <button>Add to Cart</button>
-    </div>
+------------------------------------
 
-    <hr>
+Enter the product number to buy:
+Enter quantity:
 
-    <div>
-        <h3>Watch</h3>
-        <p>Price: ₹800</p>
-        <button>Add to Cart</button>
-    </div>
+------------------------------------
+           ORDER SUMMARY
+------------------------------------
 
-    <hr>
+Product: T-Shirt
+Quantity: 1
+Total Price: ₹499
 
-    <h2>Contact Us</h2>
-    <p>Email: shop@example.com</p>
-    <p>Phone: 9876543210</p>
-
-</body>
-</html>
-
+------------------------------------
+Thank you for shopping with us!
+====================================
