@@ -1,1 +1,47 @@
-Git Practical 
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Website</title>
+</head>
+
+<body>
+
+    <h1> My Shopping Website</h1>
+
+    <hr>
+
+    <h2>Products</h2>
+
+    <div>
+        <h3>T-Shirt</h3>
+        <p>Price: ₹500</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Shoes</h3>
+        <p>Price: ₹1200</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <hr>
+
+    <div>
+        <h3>Watch</h3>
+        <p>Price: ₹800</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <hr>
+
+    <h2>Contact Us</h2>
+    <p>Email: shop@example.com</p>
+    <p>Phone: 9876543210</p>
+
+</body>
+</html>
+```
+
